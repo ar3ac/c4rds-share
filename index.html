@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>c4rds — Le tue tessere fedeltà</title>
+    <title>C4rds — Your loyalty cards</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
@@ -63,7 +63,14 @@
             </svg>
         </div>
         <h1>c4rds</h1>
-        <p class="subtitle">Tutte le tue tessere fedeltà in un'app.<br>Semplice. Veloce. Offline.</p>
+        <p class="subtitle" id="subtitle">All your loyalty cards in one app.<br>Simple. Fast. Offline.</p>
     </div>
+    <script>
+        if ((navigator.language || '').toLowerCase().startsWith('it')) {
+            document.documentElement.lang = 'it';
+            document.title = 'C4rds — Le tue tessere fedeltà';
+            document.getElementById('subtitle').innerHTML = "Tutte le tue tessere fedeltà in un'app.<br>Semplice. Veloce. Offline.";
+        }
+    </script>
 </body>
 </html>
